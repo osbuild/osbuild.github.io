@@ -702,7 +702,9 @@ expiredate = 12345
     "users": [
       { "name": "admin",
         "uid": 1200,
-        "ssh_key": "PUBLIC SSH KEY"
+        "ssh_key": "PUBLIC SSH KEY",
+        "password": "$6$CHO2$3rN8eviE2t50lmVyBYihTgVRHcaecmeCk31L...",
+        "groups": ["widget", "users", "wheel"]
       }
     ],
     "groups": [
