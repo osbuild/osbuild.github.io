@@ -55,6 +55,11 @@ This stage will return the following metadata via the osbuild API:
           "type": "boolean",
           "description": "Do not install documentation.",
           "default": false
+        },
+        "artifacts": {
+          "type": "boolean",
+          "description": "Do not install any files which are marked as artifacts, such as build-id links.",
+          "default": false
         }
       }
     },
