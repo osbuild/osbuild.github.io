@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-01 07:21:20 UTC",
+  "generated": "2026-12-02 09:17:11 UTC",
   "options": {
     "containers": {
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -75,6 +76,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -152,6 +154,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -228,6 +231,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -282,6 +286,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -337,6 +342,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -404,6 +410,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -465,6 +472,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -537,6 +545,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -594,6 +603,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -677,6 +687,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -754,6 +765,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -865,6 +877,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-eap7-rhui",
         "azure-rhui",
@@ -956,6 +969,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1032,6 +1046,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1079,6 +1094,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1132,6 +1148,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1189,6 +1206,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1225,6 +1243,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1273,6 +1292,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1348,6 +1368,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-eap7-rhui",
         "azure-rhui",
@@ -1390,6 +1411,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1465,6 +1487,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1545,6 +1568,7 @@
       ],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1622,6 +1646,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1701,6 +1726,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1758,6 +1784,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1815,6 +1842,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
@@ -1872,6 +1900,7 @@
       "bootc": [],
       "classic_image_types": [
         "ami",
+        "ami-nvidia",
         "azure",
         "azure-cvm",
         "azure-eap7-rhui",
