@@ -124,13 +124,13 @@ If we write the stage in a manifest as follows:
 ```json
 {
   "type": "org.osbuild.chmod",
-  "options": {
-    "items": {
-      "/newfile": {
-        "mode": "0444"
+    "options": {
+      "items": {
+        "/newfile": {
+          "mode": "0444"
+        }
       }
     }
-  }
 }
 ```
 then running the stage will change the mode of `newfile` to `0444` (`-r--r--r--`).
