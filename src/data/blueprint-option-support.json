@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 07:13:25 UTC",
+  "generated": "2026-12-09 07:15:02 UTC",
   "options": {
     "containers": {
       "bootc": [],
@@ -195,6 +195,7 @@
         "generic-vmdk",
         "generic-wsl",
         "image-installer",
+        "initramfs",
         "iot-commit",
         "iot-container",
         "iot-qcow2",
@@ -386,6 +387,7 @@
         "generic-vmdk",
         "generic-wsl",
         "image-installer",
+        "initramfs",
         "iot-commit",
         "iot-container",
         "iot-qcow2",
