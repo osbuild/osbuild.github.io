@@ -201,6 +201,7 @@ go run ./cmd/boot-oci setup \
   --image "${IMAGE_OCID}" \
   --arch "${IMAGE_ARCHITECTURE}" \
   --ssh-authorized-keys-file "${PATH_TO_SSH_PUBLIC_KEY}" \
+  --user-data ./user-data.yaml \
   -r "${TMP_RESOURCE_FILE}"
 ```
 where:
@@ -217,6 +218,18 @@ where:
   example `/tmp/oci-boot.json`).
 
 OCI credentials are read from `~/.oci/config`.
+
+For example, create `user-data.yaml` with an SSH user:
+
+```yaml
+#cloud-config
+users:
+  - name: example-user
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAA... replace-with-your-public-key
+```
 
 The command launches an instance, waits until it is running, and prints its
 public IP. Optional `--shape` and `--shape-config` override the default flex
@@ -244,13 +257,16 @@ go run ./cmd/boot-oci run \
   --username opc \
   --ssh-privkey "${PATH_TO_SSH_PRIVATE_KEY}" \
   --ssh-authorized-keys-file "${PATH_TO_SSH_PUBLIC_KEY}" \
+  --user-data ./user-data.yaml \
   ./check-host-config-x86_64 ./test/configs/empty.json
 ```
 
 This calls the same launch path as `setup`, SSHs into the instance using
 `${PATH_TO_SSH_PRIVATE_KEY}`, uploads the executable and its arguments, runs
 them, and then terminates the instance. `${PATH_TO_SSH_PUBLIC_KEY}` is sent
-to OCI at launch; the private key never leaves the host running `boot-oci`.
+to OCI at launch. User-data is base64-encoded as required by OCI and passed in
+the `user_data` metadata field; the private key never leaves the host running
+`boot-oci`.
 
 ### GCP
 
@@ -270,6 +286,32 @@ go run ./cmd/boot-gcp setup \
 where `${IMAGE_NAME}` is the image name in the project (not a file path).
 Credentials use Application Default Credentials or `--credentials` for a
 service account JSON file.
+
+The user is provisioned by a startup script, which requires the Google guest
+agent in the image. For images that use cloud-init instead (for example
+`gce-3p`), pass a cloud-init user-data file with `--user-data`:
+```bash
+go run ./cmd/boot-gcp setup \
+  --project "${GCP_PROJECT}" \
+  --zone "${GCP_ZONE}" \
+  --subnet "${GCP_SUBNET}" \
+  --image "${IMAGE_NAME}" \
+  --arch "${IMAGE_ARCHITECTURE}" \
+  --username osbuild \
+  --ssh-pubkey "${PATH_TO_SSH_PUBLIC_KEY}" \
+  --user-data "${PATH_TO_USER_DATA}" \
+  -r "${TMP_RESOURCE_FILE}"
+```
+The contents of `${PATH_TO_USER_DATA}` are set as the instance's `user-data`
+metadata unchanged, and must configure the user with an SSH key, for example:
+```yaml
+#cloud-config
+users:
+  - name: osbuild
+    sudo: "ALL=(ALL) NOPASSWD:ALL"
+    ssh_authorized_keys:
+      - ssh-rsa AAAA...
+```
 
 Resource IDs are written to `--resourcefile` / `-r`. Tear down with:
 ```bash
