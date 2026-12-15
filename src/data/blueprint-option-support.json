@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 07:25:15 UTC",
+  "generated": "2026-12-15 07:16:29 UTC",
   "options": {
     "containers": {
       "bootc": [],
@@ -755,6 +755,7 @@
         "minimal-raw",
         "minimal-raw-xz",
         "minimal-raw-zst",
+        "network-installer",
         "oci",
         "openstack",
         "ova",
@@ -874,6 +875,7 @@
         "iot-installer",
         "kinoite-installer",
         "minimal-installer",
+        "network-installer",
         "server-network-installer",
         "silverblue-installer",
         "sway-atomic-installer",
@@ -884,6 +886,7 @@
       "bootc": [],
       "classic_image_types": [
         "everything-network-installer",
+        "network-installer",
         "server-network-installer"
       ]
     },
@@ -963,6 +966,7 @@
         "kinoite-qcow2",
         "kinoite-raw-xz",
         "minimal-installer",
+        "network-installer",
         "server-network-installer",
         "silverblue-qcow2",
         "silverblue-raw-xz"
@@ -1649,6 +1653,7 @@
         "minimal-raw",
         "minimal-raw-xz",
         "minimal-raw-zst",
+        "network-installer",
         "oci",
         "openstack",
         "ova",
